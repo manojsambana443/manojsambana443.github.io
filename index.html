@@ -3,7 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sambana Manoj Kumar | DevOps & Cloud Engineer</title>
+<title>Sambana Manoj Kumar | AI Engineer · Agentic AI, Python, AWS</title>
+<meta name="description" content="Sambana Manoj Kumar, AI engineer with a DevOps background. I build AI agents and the backend that runs them reliably: FastAPI, LangGraph, AWS SQS, Kafka, pgvector.">
+<meta property="og:title" content="Sambana Manoj Kumar | AI Engineer">
+<meta property="og:description" content="Event-driven AI agents and permission-aware RAG, built like production systems.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manojsambana443.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -229,6 +234,27 @@
   .repo-link{font-family:var(--mono);font-size:12.5px;color:var(--mint);display:flex;align-items:center;gap:6px;}
   .repo-link:hover{text-decoration:underline;}
 
+  /* featured projects */
+  .featured{display:flex;flex-direction:column;gap:22px;margin-bottom:34px;}
+  .feat-card{border:1px solid var(--border);border-radius:6px;background:var(--panel);overflow:hidden;transition:border-color .15s;}
+  .feat-card:hover{border-color:var(--mint-dim);}
+  .feat-body{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:0;}
+  @media (max-width:860px){.feat-body{grid-template-columns:minmax(0,1fr);}}
+  .feat-main{padding:24px 26px;}
+  .feat-side{padding:24px 26px;border-left:1px solid var(--border);background:var(--panel-2);}
+  @media (max-width:860px){.feat-side{border-left:none;border-top:1px solid var(--border);}}
+  .feat-title{font-size:20px;font-weight:800;margin-bottom:8px;color:var(--text);}
+  .feat-desc{font-size:14px;color:var(--muted);margin-bottom:14px;}
+  .flow{font-family:var(--mono);font-size:11.5px;color:var(--muted);background:var(--bg);border:1px solid var(--border);border-radius:4px;padding:10px 12px;margin-bottom:14px;line-height:1.7;}
+  .flow b{color:var(--mint);font-weight:500;}
+  .metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;}
+  .metric{border:1px solid var(--border);border-radius:4px;padding:10px 12px;background:var(--panel);}
+  .metric .v{font-family:var(--mono);font-size:19px;font-weight:600;color:var(--mint);line-height:1.2;}
+  .metric .l{font-size:11.5px;color:var(--muted);line-height:1.35;margin-top:3px;}
+  .side-note{font-size:11.5px;color:var(--dim);line-height:1.5;}
+  .side-note a{color:var(--mint);}
+  .sub-head{font-family:var(--mono);font-size:12px;color:var(--dim);margin:6px 0 16px;}
+
   /* ---------- skills ---------- */
   .skill-groups{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
   @media (max-width:700px){.skill-groups{grid-template-columns:1fr;}}
@@ -274,7 +300,7 @@
 
 <header>
   <div class="nav-inner">
-    <div class="prompt">manoj@devops:~$<span class="caret"></span></div>
+    <div class="prompt">manoj@ai-ops:~$<span class="caret"></span></div>
     <nav>
       <a href="#about">about</a>
       <a href="#experience">experience</a>
@@ -292,18 +318,19 @@
   <section class="hero" style="border-top:none;padding-top:64px;">
     <div class="eyebrow"><span class="dot"></span> all systems operational</div>
     <h1>Sambana Manoj Kumar</h1>
-    <p class="role-line">DevOps &amp; Cloud Engineer with <strong>2 years</strong> of experience building and operating infrastructure across <strong>AWS, Azure, and GCP</strong>, provisioning, deploying, and keeping production systems observable.</p>
+    <p class="role-line"><strong>AI Engineer</strong> with a DevOps background. I build AI agents and the backend that runs them reliably: <strong>FastAPI, LangGraph, AWS SQS, Kafka, Celery and pgvector</strong>, deployed with Terraform and Kubernetes. Before this, <strong>2 years</strong> running AWS and Kubernetes in production at LTIMindtree.</p>
 
     <div class="pills">
-      <div class="pill"><span class="dot"></span>DevOps Engineer</div>
-      <div class="pill"><span class="dot"></span>Cloud Engineer</div>
-      <div class="pill"><span class="dot"></span>SRE</div>
-      <div class="pill"><span class="dot"></span>Platform Engineer</div>
+      <div class="pill"><span class="dot"></span>AI Engineer</div>
+      <div class="pill"><span class="dot"></span>Agentic AI</div>
+      <div class="pill"><span class="dot"></span>RAG</div>
+      <div class="pill"><span class="dot"></span>DevOps / SRE</div>
+      <div class="pill"><span class="dot"></span>Immediate joiner</div>
     </div>
 
     <div class="cta-row">
-      <a class="btn btn-primary" href="#contact">Get in touch →</a>
-      <a class="btn btn-ghost" href="Manoj_Kumar_Sambana_Resume.pdf" download>↓ Download Resume</a>
+      <a class="btn btn-primary" href="#projects">See the projects →</a>
+      <a class="btn btn-ghost" href="Sambana_Manoj_Kumar_Resume.pdf" download>↓ Download Resume</a>
       <a class="btn btn-ghost" href="https://github.com/manojsambana443" target="_blank" rel="noopener">View GitHub</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/manoj-kumar-sambana/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
@@ -315,24 +342,24 @@
       </div>
       <div class="status-grid">
         <div class="status-tile">
+          <div class="t-top"><span class="t-name">AI Agents</span><span class="t-status"><span class="dot"></span>operational</span></div>
+          <div class="t-desc">LangGraph multi-agent workflows, tool calling, guardrails, LLM fallback</div>
+        </div>
+        <div class="status-tile">
+          <div class="t-top"><span class="t-name">RAG</span><span class="t-status"><span class="dot"></span>operational</span></div>
+          <div class="t-desc">pgvector hybrid search, reranking, cited answers, access control in SQL</div>
+        </div>
+        <div class="status-tile">
+          <div class="t-top"><span class="t-name">Messaging</span><span class="t-status"><span class="dot"></span>operational</span></div>
+          <div class="t-desc">AWS SQS + DLQ, Kafka, Celery, idempotent consumers, retries</div>
+        </div>
+        <div class="status-tile">
           <div class="t-top"><span class="t-name">AWS</span><span class="t-status"><span class="dot"></span>operational</span></div>
-          <div class="t-desc">EC2, VPC, IAM, S3, RDS, EKS, ECR, provisioned via Terraform in production</div>
-        </div>
-        <div class="status-tile">
-          <div class="t-top"><span class="t-name">Azure</span><span class="t-status"><span class="dot"></span>operational</span></div>
-          <div class="t-desc">AKS, ACR, Functions, Monitor, deployed via Azure DevOps CI/CD</div>
-        </div>
-        <div class="status-tile">
-          <div class="t-top"><span class="t-name">GCP</span><span class="t-status"><span class="dot"></span>operational</span></div>
-          <div class="t-desc">Compute + networking provisioned with Terraform, configured via Ansible</div>
+          <div class="t-desc">EKS, EC2, S3, RDS, IAM, SQS, SNS, CloudWatch, provisioned with Terraform</div>
         </div>
         <div class="status-tile">
           <div class="t-top"><span class="t-name">Kubernetes</span><span class="t-status"><span class="dot"></span>operational</span></div>
-          <div class="t-desc">Deployments, scaling, HPA, production workloads on EKS &amp; AKS</div>
-        </div>
-        <div class="status-tile">
-          <div class="t-top"><span class="t-name">CI/CD</span><span class="t-status"><span class="dot"></span>operational</span></div>
-          <div class="t-desc">Jenkins, GitHub Actions, Azure DevOps, ArgoCD, GitOps rollouts</div>
+          <div class="t-desc">EKS, Helm, KEDA autoscaling, RBAC, GitOps with ArgoCD</div>
         </div>
         <div class="status-tile">
           <div class="t-top"><span class="t-name">Monitoring</span><span class="t-status"><span class="dot"></span>operational</span></div>
@@ -349,11 +376,12 @@
       <div class="readme-bar"><span></span><span></span><span></span><span class="fname">README.md</span></div>
       <div class="readme-body">
         <p class="comment"># about</p>
-        <p>I work as a <span class="hl">DevOps and Cloud Engineer</span>, currently at LTIMindtree, building and operating cloud infrastructure that keeps production systems stable and teams shipping without friction. Over the past two years I've worked hands-on across <span class="hl">AWS and Azure</span>, provisioning infrastructure with Terraform, running containerized workloads on Kubernetes, and building CI/CD pipelines that teams actually rely on day to day.</p>
+        <p>I build <span class="hl">AI agents and the systems around them</span>. Getting an agent to answer is the easy part. The hard part is everything around it: duplicate events, workers that crash mid-run, LLM providers that time out, models that suggest something dangerous, and users who must only see what they're allowed to see. I design for those cases first.</p>
+        <p>That habit comes from <span class="hl">2 years as a cloud and infrastructure engineer at LTIMindtree</span>, where I ran AWS and Kubernetes for a US healthcare platform, provisioned infrastructure with Terraform, built CI/CD pipelines, and was on call for production.</p>
         <p class="comment"># reliability</p>
         <p>A big part of the job has been keeping systems reliable, not just running. I set up monitoring and observability using Prometheus, Grafana, and CloudWatch, and have been steadily moving toward SRE practices such as defining SLIs and SLOs, tracking MTTR, and handling on-call rotations through PagerDuty with proper RCAs and runbooks.</p>
-        <p class="comment"># beyond the day job</p>
-        <p>I built an AI agent on the Lyzr framework that classifies production incidents and proposes fixes from an approved list, cutting AI processing cost by 97 percent, part of a growing focus on applying agentic AI to real DevOps and SRE workflows. I also built a full Azure project (AKS, Terraform, Azure DevOps CI/CD, serverless processing, monitoring) to go deeper on Azure specifically, and a GCP project to get hands-on with Terraform and Ansible on Google Cloud. All three are linked below with the actual code, not just a description.</p>
+        <p class="comment"># now</p>
+        <p>I'm upskilling in AI and DevOps at <span class="hl">Scaler Academy</span> and building production-style AI systems: <span class="hl">OpsPilot</span>, an event-driven multi-agent incident responder, and <span class="hl">AccessRAG</span>, a permission-aware RAG platform. Both are open source, tested in CI and benchmarked under failure, and the numbers below come from those benchmarks. I'm looking for AI engineer roles where agents need to run reliably in production, and I can join immediately.</p>
       </div>
     </div>
   </section>
@@ -379,7 +407,19 @@
       <div class="log-line">Managed <span class="k">MySQL and RDS databases</span>, with some exposure to MongoDB, handling backups, recovery testing, and disaster recovery planning.</div>
       <div class="log-line">Implemented <span class="k">monitoring and observability</span> using Prometheus, Grafana, and CloudWatch, configuring SNS-based alerts, defining SLIs and SLOs, and tracking MTTR.</div>
       <div class="log-line">Used <span class="k">CloudTrail</span> for account-level audit tracking, took on-call rotations via PagerDuty, and documented RCAs and runbooks after incidents.</div>
+      <div class="log-line">Used <span class="k">SQS queues</span> to decouple background jobs between services, with dead-letter queues for failed messages.</div>
       <div class="log-line">Wrote <span class="k">Python and Bash scripts</span> to automate recurring ops tasks, working closely with development, QA, and security teams during releases.</div>
+    </div>
+
+    <div class="job-head" style="margin-top:40px;">
+      <div>
+        <div class="job-title">AI and DevOps Upskilling</div>
+        <div class="job-meta">Scaler Academy</div>
+      </div>
+      <div class="job-dates">Oct 2025 → Oct 2026</div>
+    </div>
+    <div class="log">
+      <div class="log-line">Structured program in <span class="k">AI/MLOps, cloud infrastructure and DevOps</span>, covering LLM application development, CI/CD, container orchestration and observability.</div>
     </div>
   </section>
 
@@ -387,6 +427,75 @@
   <section id="projects" class="reveal">
     <div class="sec-head"><span class="sec-tag">03</span><span class="sec-title">projects.deployed</span></div>
 
+    <div class="featured">
+      <div class="feat-card">
+        <div class="feat-body">
+          <div class="feat-main">
+            <div class="proj-status"><span class="dot"></span>featured · ci passing</div>
+            <div class="feat-title">OpsPilot: Event-Driven Multi-Agent Incident Response</div>
+            <div class="feat-desc">Alerts flow through FastAPI into AWS SQS. Workers run a LangGraph workflow where specialist agents diagnose the incident in parallel, and a remediation agent proposes one safe fix. A human approves it before Celery executes it.</div>
+            <div class="flow">Alertmanager → <b>FastAPI</b> → <b>SQS</b> (+DLQ) → workers → <b>LangGraph</b> [router → logs · k8s · runbooks → remediation] → approval → <b>Celery</b></div>
+            <ul class="proj-list" style="padding:0;">
+              <li>Safe under at-least-once delivery: outbox relay, Redis idempotency claims, conditional state transitions, DLQ with redrive</li>
+              <li>LLM gateway with Groq → Gemini fallback, per-provider circuit breakers, JSON schema repair and token tracking</li>
+              <li>Guardrails against prompt injection hidden in logs. Every fix must pass an action allowlist with bounds</li>
+              <li>Terraform (SQS, EKS, IRSA), Helm with read-only RBAC for agents, KEDA autoscaling on queue depth</li>
+            </ul>
+          </div>
+          <div class="feat-side">
+            <div class="panel-label">measured · 300-alert burst, 4 workers</div>
+            <div class="metrics">
+              <div class="metric"><div class="v">300/300</div><div class="l">incidents analysed exactly once</div></div>
+              <div class="metric"><div class="v">0</div><div class="l">lost with 10% duplicates + 5% injected failures</div></div>
+              <div class="metric"><div class="v">12 ms</div><div class="l">webhook p95</div></div>
+              <div class="metric"><div class="v">145 ms</div><div class="l">pipeline overhead p95 (no LLM)</div></div>
+            </div>
+            <div class="side-note">Method and caveats in <a href="https://github.com/manojsambana443/opspilot/blob/main/docs/results.md" target="_blank" rel="noopener">docs/results.md</a>.</div>
+          </div>
+        </div>
+        <div class="proj-tags">
+          <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">AWS SQS</span><span class="tag">Celery</span><span class="tag">Redis</span><span class="tag">MongoDB</span><span class="tag">Terraform</span><span class="tag">Helm</span><span class="tag">KEDA</span>
+        </div>
+        <div class="proj-foot">
+          <a class="repo-link" href="https://github.com/manojsambana443/opspilot" target="_blank" rel="noopener">↗ view repo</a>
+        </div>
+      </div>
+
+      <div class="feat-card">
+        <div class="feat-body">
+          <div class="feat-main">
+            <div class="proj-status"><span class="dot"></span>featured · ci passing</div>
+            <div class="feat-title">AccessRAG: Permission-Aware Enterprise RAG</div>
+            <div class="feat-desc">Users only get answers from documents their groups can read. Group claims from a verified JWT are applied inside the retrieval SQL, so restricted chunks are never retrieved, never ranked, and never reach the LLM.</div>
+            <div class="flow">upload → <b>S3</b> → <b>Kafka</b> → ingest workers [parse · chunk · redact PII · embed] → <b>pgvector</b> ← hybrid search + ACL filter ← <b>FastAPI</b></div>
+            <ul class="proj-list" style="padding:0;">
+              <li>Hybrid search in one SQL statement: pgvector HNSW and Postgres full text, fused with RRF, then cross-encoder reranking</li>
+              <li>Kafka ingestion keyed per document for ordering, idempotent processing, content-hash change detection, dead-letter topic</li>
+              <li>Cited answers with a refusal when there's no evidence, worded the same so restricted documents don't reveal they exist</li>
+              <li>Answer cache scoped by user groups, invalidated on every ingest, plus per-user rate limiting</li>
+            </ul>
+          </div>
+          <div class="feat-side">
+            <div class="panel-label">measured · 1,000 docs, 8 groups, 2 tenants</div>
+            <div class="metrics">
+              <div class="metric"><div class="v">0</div><div class="l">access leaks across 9,969 returned chunks</div></div>
+              <div class="metric"><div class="v">0</div><div class="l">cross-tenant leaks</div></div>
+              <div class="metric"><div class="v">0</div><div class="l">raw PII left in 5,037 stored chunks</div></div>
+              <div class="metric"><div class="v">8.8 ms</div><div class="l">hybrid search p95</div></div>
+            </div>
+            <div class="side-note">Method and caveats in <a href="https://github.com/manojsambana443/accessrag/blob/main/docs/results.md" target="_blank" rel="noopener">docs/results.md</a>.</div>
+          </div>
+        </div>
+        <div class="proj-tags">
+          <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Kafka</span><span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">Redis</span><span class="tag">S3</span><span class="tag">JWT</span><span class="tag">Terraform</span><span class="tag">Helm</span>
+        </div>
+        <div class="proj-foot">
+          <a class="repo-link" href="https://github.com/manojsambana443/accessrag" target="_blank" rel="noopener">↗ view repo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-head">// earlier projects</div>
     <div class="proj-grid">
       <div class="proj-card">
         <div class="proj-top">
@@ -475,6 +584,30 @@
     <div class="sec-head"><span class="sec-tag">04</span><span class="sec-title">skills.json</span></div>
     <div class="skill-groups">
       <div class="skill-group">
+        <div class="skill-cat">AI Agents</div>
+        <div class="skill-tags">
+          <span class="skill-tag">LangGraph</span><span class="skill-tag">LangChain</span><span class="skill-tag">Multi-agent routing</span><span class="skill-tag">Tool calling</span><span class="skill-tag">Structured output</span><span class="skill-tag">Guardrails</span><span class="skill-tag">Groq / Gemini APIs</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-cat">RAG</div>
+        <div class="skill-tags">
+          <span class="skill-tag">pgvector</span><span class="skill-tag">Embeddings</span><span class="skill-tag">Hybrid search (RRF)</span><span class="skill-tag">Cross-encoder reranking</span><span class="skill-tag">Chunking</span><span class="skill-tag">Retrieval evals</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-cat">Backend</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span><span class="skill-tag">FastAPI</span><span class="skill-tag">Pydantic</span><span class="skill-tag">REST APIs</span><span class="skill-tag">Microservices</span><span class="skill-tag">JWT auth</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-cat">Async &amp; Messaging</div>
+        <div class="skill-tags">
+          <span class="skill-tag">AWS SQS</span><span class="skill-tag">SNS</span><span class="skill-tag">Kafka</span><span class="skill-tag">Celery</span><span class="skill-tag">Redis</span><span class="skill-tag">Idempotency</span><span class="skill-tag">DLQ &amp; retries</span>
+        </div>
+      </div>
+      <div class="skill-group">
         <div class="skill-cat">Cloud Platforms</div>
         <div class="skill-tags">
           <span class="skill-tag">AWS</span><span class="skill-tag">Microsoft Azure</span><span class="skill-tag">Google Cloud Platform</span>
@@ -495,7 +628,7 @@
       <div class="skill-group">
         <div class="skill-cat">Containers &amp; Orchestration</div>
         <div class="skill-tags">
-          <span class="skill-tag">Docker</span><span class="skill-tag">Kubernetes</span><span class="skill-tag">Helm</span><span class="skill-tag">ArgoCD</span>
+          <span class="skill-tag">Docker</span><span class="skill-tag">Kubernetes</span><span class="skill-tag">Helm</span><span class="skill-tag">KEDA</span><span class="skill-tag">ArgoCD</span>
         </div>
       </div>
       <div class="skill-group">
@@ -519,7 +652,7 @@
       <div class="skill-group">
         <div class="skill-cat">Databases</div>
         <div class="skill-tags">
-          <span class="skill-tag">MySQL</span><span class="skill-tag">AWS RDS</span><span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">PostgreSQL</span><span class="skill-tag">MySQL</span><span class="skill-tag">AWS RDS</span><span class="skill-tag">MongoDB</span><span class="skill-tag">Redis</span>
         </div>
       </div>
       <div class="skill-group">
@@ -544,6 +677,9 @@
         <div class="panel-label">Certifications</div>
         <div class="cert-row"><span class="cert-badge"></span><span class="cert-name">Microsoft Certified: Azure Administrator Associate (AZ-104)</span></div>
         <div class="cert-row"><span class="cert-badge"></span><span class="cert-name">Microsoft Certified: Azure Fundamentals (AZ-900)</span></div>
+        <div class="cert-row"><span class="cert-badge"></span><span class="cert-name">AWS Certified Cloud Practitioner (CLF-C02)</span></div>
+        <div class="cert-row"><span class="cert-badge"></span><span class="cert-name">AWS Agentic AI Demonstrated</span></div>
+        <div class="cert-row"><span class="cert-badge"></span><span class="cert-name">AWS Educate: Introduction to Generative AI</span></div>
       </div>
     </div>
   </section>
@@ -553,10 +689,10 @@
     <div class="sec-head"><span class="sec-tag">06</span><span class="sec-title">contact</span></div>
     <div class="contact-panel">
       <div class="contact-title">$ contact --reach-out</div>
-      <div class="contact-sub">Open to DevOps Engineer, Cloud Engineer, SRE, and Platform Engineer roles, based in Hyderabad, India.</div>
+      <div class="contact-sub">Open to AI Engineer roles, and to DevOps, SRE and platform roles with an AI focus. Based in Hyderabad, India, open to remote, immediate joiner.</div>
       <div class="contact-links">
         <a class="btn btn-primary" href="mailto:manojsambana443@gmail.com">Email me</a>
-        <a class="btn btn-ghost" href="Manoj_Kumar_Sambana_Resume.pdf" download>↓ Download Resume</a>
+        <a class="btn btn-ghost" href="Sambana_Manoj_Kumar_Resume.pdf" download>↓ Download Resume</a>
         <a class="btn btn-ghost" href="tel:+917997643499">+91-7997643499</a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/manoj-kumar-sambana/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn btn-ghost" href="https://github.com/manojsambana443" target="_blank" rel="noopener">GitHub</a>
